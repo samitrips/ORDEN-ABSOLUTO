@@ -1,0 +1,6 @@
+{
+  "name": "SAMI TRIPS — Plan Operativo",
+  "description": "Plan operativo de 30 días para Sami Trips: ventas, entrega de servicios, capacidad semanal y creación de contenido.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
